@@ -1,0 +1,11 @@
+Die fünf bekanntesten Kryptowährungen sind Bitcoin (BTC), Ethereum (ETH), Binance Coin (BNB), Ripple (XRP) und Litecoin (LTC). Hier sind ihre Hauptziele:
+
+- **Bitcoin (BTC):** Bitcoin war die erste und ist nach wie vor die bekannteste Kryptowährung. Das Hauptziel von Bitcoin besteht darin, ein dezentrales digitales Zahlungssystem zu schaffen, das unabhängig von zentralen Institutionen funktioniert. Bitcoin zielt darauf ab, eine Peer-to-Peer-Transaktionsmethode anzubieten, die sicher, transparent und frei von Intermediären ist.
+
+- **Ethereum (ETH):** Ethereum ist eine Plattform für dezentrale Anwendungen (Decentralized Applications, DApps) und Smart Contracts. Das Hauptziel von Ethereum besteht darin, Entwicklern die Möglichkeit zu geben, ihre eigenen dezentralen Anwendungen auf der Ethereum-Blockchain zu erstellen. Ethereum zielt darauf ab, Innovationen in den Bereichen Finanzen, Identitätsprüfung, digitale Verträge und mehr voranzutreiben.
+
+- **Binance Coin (BNB):** Binance Coin ist die native Kryptowährung der Binance-Börse, einer der größten Kryptowährungsbörsen weltweit. Das Hauptziel von Binance Coin besteht darin, den Handel auf der Binance-Plattform zu erleichtern, einschließlich der Bezahlung von Handelsgebühren. Binance Coin hat auch weitere Anwendungsfälle, wie die Teilnahme an Token Sales und die Nutzung von Binance-Diensten.
+
+- **Ripple (XRP):** Ripple ist ein Zahlungsprotokoll und eine Kryptowährung, die darauf abzielt, den grenzüberschreitenden Zahlungsverkehr zu verbessern. Das Hauptziel von Ripple besteht darin, eine effizientere Alternative zu traditionellen Zahlungssystemen anzubieten, indem es schnelle und kostengünstige internationale Überweisungen ermöglicht. Ripple zielt darauf ab, Banken und Zahlungsdienstleistern dabei zu helfen, ihre Zahlungsabwicklungsprozesse zu optimieren.
+
+- **Litecoin (LTC):** Litecoin ist eine Peer-to-Peer-Kryptowährung, die auf der Bitcoin-Technologie basiert. Das Hauptziel von Litecoin besteht darin, eine schnellere und skalierbarere Alternative zu Bitcoin zu sein. Litecoin zielt darauf ab, Transaktionen schneller zu bestätigen und niedrigere Transaktionsgebühren anzubieten. Es wird oft als "Silber" im Vergleich zu Bitcoins "Gold" bezeichnet.
